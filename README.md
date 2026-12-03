@@ -124,7 +124,7 @@ sudo apt-get install jenkins -y
   ```bash
   eksctl create cluster --name=wanderlust \
                       --region=us-east-2 \
-                      --version=1.30 \
+                      --version=1.35 \
                       --without-nodegroup
   ```
   - <b>Associate IAM OIDC Provider (Master machine)</b>
