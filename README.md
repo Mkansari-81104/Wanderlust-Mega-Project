@@ -137,15 +137,15 @@ sudo apt-get install jenkins -y
   - <b>Create Nodegroup (Master machine)</b>
   ```bash
   eksctl create nodegroup --cluster=wanderlust \
-                       --region=us-east-2 \
-                       --name=wanderlust \
-                       --node-type=t2.large \
-                       --nodes=2 \
-                       --nodes-min=2 \
-                       --nodes-max=2 \
-                       --node-volume-size=29 \
-                       --ssh-access \
-                       --ssh-public-key=eks-nodegroup-key 
+  --region=us-east-2 \
+  --name=wanderlust \
+  --node-type=YOUR_ELIGIBLE_INSTANCE_TYPE \
+  --nodes=2 \
+  --nodes-min=2 \
+  --nodes-max=2 \
+  --node-volume-size=29 \
+  --ssh-access \
+  --ssh-public-key=eks-nodegroup-key
   ```
 > [!Note]
 >  Make sure the ssh-public-key "eks-nodegroup-key is available in your aws account"
