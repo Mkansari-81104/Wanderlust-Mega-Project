@@ -136,8 +136,9 @@ sudo apt-get install jenkins -y
   ```
   - <b>Create Nodegroup (Master machine)</b>
   ```bash
-eksctl create nodegroup --cluster=wanderlust \
-  --region=us-east-2 \
+eksctl create nodegroup \
+  --cluster=wanderlust \
+  --region=ap-southeast-2 \
   --name=wanderlust \
   --node-type=m7i-flex.large \
   --nodes=2 \
