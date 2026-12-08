@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: mohsin2026/wanderlust-frontend-beta:v2.2
+          image: mohsin2026/wanderlust-frontend-beta:
           ports:
             - containerPort: 5173
 ---
