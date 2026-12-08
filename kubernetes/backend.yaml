@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: mohsin2026/wanderlust-frontend-beta:v2.1
+          image: mohsin2026/wanderlust-backend-beta:v2.1
           ports:
             - containerPort: 8080
 ---
