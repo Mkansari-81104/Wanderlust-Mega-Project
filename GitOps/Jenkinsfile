@@ -96,7 +96,7 @@ pipeline {
                     </body>
                     </html>
             """,
-            to: 'mkansari81104@gmail.com
+            to: 'mkansari81104@gmail.com'
             mimeType: 'text/html'
             }
         }
